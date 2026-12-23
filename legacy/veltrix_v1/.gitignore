@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+workspace/results/alu_sim
+workspace/results/*.log
